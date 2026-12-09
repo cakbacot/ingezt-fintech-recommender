@@ -1,0 +1,813 @@
+jangka_waktu_investasi,kebutuhan_likuiditas,toleransi_volatilitas,toleransi_risiko,tujuan_investasi,pengalaman_investasi,tingkat_keyakinan_term,profil_risiko
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tidak Valid,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),,Tinggi,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+,Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Ragu Ekstrem,Konservatif
+Panjang (>3 Tahun),Rendah,Rendah,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,,Dana Darurat,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Tahu,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Tinggi,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Tinggi,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+,Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Pendek (<1 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Rendah,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+,Rendah,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Rendah,,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Tinggi,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+,Sedang,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+,Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+,Sedang,Tinggi,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+,Sedang,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Tinggi,Rendah,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+,Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Tahu,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+,Tinggi,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Tidak Tahu,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+,Sedang,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+,Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Rendah,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Rendah,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Tinggi,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+,Rendah,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Dana Darurat,Menengah (1-2 Tahun),,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Tahu,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Tidak Tahu,Konservatif
+Pendek (<1 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+,Rendah,Sedang,Rendah,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Rendah,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Rendah,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Rendah,Spekulasi/Agresif,Menengah (1-2 Tahun),,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+,Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+,Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),,Sedang,,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),,Rendah,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Tinggi,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Tinggi,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Agresif
+,Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Tahu,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Pendek (<1 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),,Rendah,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),,Tinggi,,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+,Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+,Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Rendah,,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Tinggi,,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Tinggi,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+,Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Rendah,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Berpengalaman (>2 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Rendah,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Rendah,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Tahu,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Dana Darurat,Berpengalaman (>2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Tinggi,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Tinggi,Tinggi,Pertumbuhan Aset,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Rendah,Rendah,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Tidak Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Pemula (<1 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),,Rendah,,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Tahu,Agresif
+,Sedang,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Tinggi,Rendah,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Sedikit Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Rendah,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),,Moderat
+Menengah (1-3 Tahun),Rendah,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Rendah,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Konservatif
+Panjang (>3 Tahun),Tinggi,Tinggi,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Pendek (<1 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Sedang,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Pendek (<1 Tahun),Rendah,Rendah,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Sangat Yakin,Moderat
+Menengah (1-3 Tahun),Rendah,Tinggi,,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Pemula (<1 Tahun),Tidak Tahu,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Rendah,Pertumbuhan Aset,Pemula (<1 Tahun),Tidak Tahu,Moderat
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Dana Darurat,Menengah (1-2 Tahun),Cukup Yakin,Moderat
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Dana Darurat,Pemula (<1 Tahun),Yakin,Moderat
+Panjang (>3 Tahun),Rendah,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sedikit Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sedikit Yakin,Agresif
+Panjang (>3 Tahun),Sedang,Tinggi,Sedang,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),,Sedang,Tinggi,Pertumbuhan Aset,Menengah (1-2 Tahun),Tidak Tahu,Agresif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Pendapatan Pasif,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Tinggi,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Sangat Yakin,Moderat
+Panjang (>3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Cukup Yakin,Agresif
+Panjang (>3 Tahun),Rendah,Sedang,Tinggi,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Agresif
+Menengah (1-3 Tahun),Tinggi,Rendah,Tinggi,Spekulasi/Agresif,Menengah (1-2 Tahun),Sedikit Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Sedang,Sedang,Pendapatan Pasif,Pemula (<1 Tahun),Yakin,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,Tinggi,Dana Darurat,Menengah (1-2 Tahun),Yakin,Moderat
+Menengah (1-3 Tahun),Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Pertumbuhan Aset,Pemula (<1 Tahun),,Moderat
+Pendek (<1 Tahun),Tinggi,Sedang,,Dana Darurat,Berpengalaman (>2 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Pendapatan Pasif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Sedang,Sedang,Pertumbuhan Aset,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Menengah (1-3 Tahun),Sedang,Sedang,Sedang,Spekulasi/Agresif,Menengah (1-2 Tahun),Tidak Tahu,Agresif
+Panjang (>3 Tahun),Rendah,Tinggi,Tinggi,Spekulasi/Agresif,Berpengalaman (>2 Tahun),Yakin,Agresif
+Menengah (1-3 Tahun),Rendah,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Rendah,Dana Darurat,Pemula (<1 Tahun),Tidak Yakin,Konservatif
+Pendek (<1 Tahun),Tinggi,Rendah,Sedang,Dana Darurat,Pemula (<1 Tahun),Cukup Yakin,Konservatif
+Panjang (>3 Tahun),Sedang,Sedang,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Sangat Yakin,Agresif
+Pendek (<1 Tahun),Tinggi,Tinggi,Sedang,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat
+Menengah (1-3 Tahun),Rendah,Rendah,Tinggi,Pendapatan Pasif,Menengah (1-2 Tahun),Tidak Tahu,Moderat

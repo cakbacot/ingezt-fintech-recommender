@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INGEZT — Sistem Rekomendasi Investasi Multisektor Gen Z</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero-header">
+      <div class="hero-brand">
+        <span class="badge-pill">PyTorch (.pth) + Certainty Factor</span>
+        <h1>INGEZT <span class="subtitle-inline">Information Gen Z for Invest</span></h1>
+        <p class="hero-desc">
+          Sistem rekomendasi instrumen investasi multisektor berbasis klasifikasi profil risiko Machine Learning dan penanganan ketidakpastian <em>Certainty Factor</em>.
+        </p>
+      </div>
+      <div class="model-status-card">
+        <div class="status-title">Status Model Terintegrasi</div>
+        <div class="status-file"><code>models/model_ingezt_goodfit.pth</code></div>
+        <div class="metrics-row">
+          <div class="metric-chip">
+            <span class="metric-label">Test Acc</span>
+            <span class="metric-val">{{ metrics.get('test_acc', '-') }}%</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-label">Test F1</span>
+            <span class="metric-val">{{ metrics.get('test_f1', '-') }}%</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-label">Status</span>
+            <span class="metric-val goodfit">{{ metrics.get('status', 'Goodfit') }}</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid-layout">
+      <section class="card form-card">
+        <h2>1. Kuesioner Profil Risiko Investor</h2>
+        <p class="section-hint">Lengkapi kriteria preferensi dan tingkat keyakinan Anda terhadap jawaban yang diberikan.</p>
+
+        <form id="ingezt-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="jangka_waktu_investasi">Jangka Waktu Investasi</label>
+              <select id="jangka_waktu_investasi" name="jangka_waktu_investasi" required>
+                {% for opt in mappings['jangka_waktu_investasi'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="kebutuhan_likuiditas">Kebutuhan Likuiditas</label>
+              <select id="kebutuhan_likuiditas" name="kebutuhan_likuiditas" required>
+                {% for opt in mappings['kebutuhan_likuiditas'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="toleransi_volatilitas">Toleransi Volatilitas</label>
+              <select id="toleransi_volatilitas" name="toleransi_volatilitas" required>
+                {% for opt in mappings['toleransi_volatilitas'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="toleransi_risiko">Toleransi Risiko</label>
+              <select id="toleransi_risiko" name="toleransi_risiko" required>
+                {% for opt in mappings['toleransi_risiko'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tujuan_investasi">Tujuan Investasi</label>
+              <select id="tujuan_investasi" name="tujuan_investasi" required>
+                {% for opt in mappings['tujuan_investasi'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pengalaman_investasi">Pengalaman Investasi</label>
+              <select id="pengalaman_investasi" name="pengalaman_investasi" required>
+                {% for opt in mappings['pengalaman_investasi'].keys() %}
+                <option value="{{ opt }}" {% if loop.index == 2 %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="cf-section">
+            <h3>2. Skala Keyakinan Pengguna (<em>CF<sub>user</sub></em>)</h3>
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label for="cf_term_1">Keyakinan Horizon &amp; Likuiditas</label>
+                <select id="cf_term_1" name="cf_term_1">
+                  {% for opt, val in mappings['tingkat_keyakinan_term'].items() %}
+                  <option value="{{ opt }}" {% if opt == 'Yakin' %}selected{% endif %}>{{ opt }} ({{ val }})</option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cf_term_2">Keyakinan Toleransi Risiko</label>
+                <select id="cf_term_2" name="cf_term_2">
+                  {% for opt, val in mappings['tingkat_keyakinan_term'].items() %}
+                  <option value="{{ opt }}" {% if opt == 'Cukup Yakin' %}selected{% endif %}>{{ opt }} ({{ val }})</option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cf_term_3">Keyakinan Tujuan Investasi</label>
+                <select id="cf_term_3" name="cf_term_3">
+                  {% for opt, val in mappings['tingkat_keyakinan_term'].items() %}
+                  <option value="{{ opt }}" {% if opt == 'Yakin' %}selected{% endif %}>{{ opt }} ({{ val }})</option>
+                  {% endfor %}
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary" id="submit-btn">
+            Analisis Profil &amp; Rekomendasi
+          </button>
+        </form>
+      </section>
+
+      <section class="card result-card">
+        <h2>3. Hasil Klasifikasi &amp; Rekomendasi</h2>
+        <div id="empty-state" class="empty-state">
+          <p>Isi kuesioner di sebelah kiri lalu klik <strong>Analisis Profil &amp; Rekomendasi</strong> untuk melihat hasil prediksi model PyTorch dan peringkat instrumen investasi.</p>
+        </div>
+
+        <div id="result-content" class="hidden">
+          <div class="profile-banner">
+            <div>
+              <span class="banner-label">Profil Risiko Terprediksi</span>
+              <div id="risk-badge" class="risk-badge">Moderat</div>
+            </div>
+            <div class="cf-avg-box">
+              <span class="banner-label">Rata-rata CF<sub>user</sub></span>
+              <strong id="cf-avg-val">0.73</strong>
+            </div>
+          </div>
+
+          <div class="prob-section">
+            <h3>Distribusi Probabilitas Kelas (Softmax PyTorch)</h3>
+            <div id="prob-bars" class="prob-bars"></div>
+          </div>
+
+          <div class="reco-section">
+            <h3>Peringkat Instrumen Multisektor (Certainty Factor)</h3>
+            <div id="reco-list" class="reco-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Mochammad Wildan (NPM 202343501453) &bull; Teknik Informatika &bull; Universitas Indraprasta PGRI (2026)</span>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById("ingezt-form");
+    const submitBtn = document.getElementById("submit-btn");
+    const emptyState = document.getElementById("empty-state");
+    const resultContent = document.getElementById("result-content");
+    const riskBadge = document.getElementById("risk-badge");
+    const cfAvgVal = document.getElementById("cf-avg-val");
+    const probBars = document.getElementById("prob-bars");
+    const recoList = document.getElementById("reco-list");
+
+    async function runPrediction() {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Memproses...";
+
+      const payload = Object.fromEntries(new FormData(form).entries());
+      try {
+        const res = await fetch("/predict", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          alert(data.error || "Terjadi kesalahan saat memproses prediksi.");
+          return;
+        }
+
+        emptyState.classList.add("hidden");
+        resultContent.classList.remove("hidden");
+
+        riskBadge.textContent = data.profil_risiko;
+        riskBadge.className = "risk-badge " + data.profil_risiko.toLowerCase();
+        cfAvgVal.textContent = data.cf_avg;
+
+        probBars.innerHTML = "";
+        for (const [cls, pct] of Object.entries(data.probabilities)) {
+          probBars.innerHTML += `
+            <div class="prob-item">
+              <div class="prob-head"><span>${cls}</span><span>${pct}%</span></div>
+              <div class="bar-track"><div class="bar-fill prob-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }
+
+        recoList.innerHTML = "";
+        data.recommendations.forEach((item, idx) => {
+          recoList.innerHTML += `
+            <div class="reco-item">
+              <div class="reco-top">
+                <span class="reco-rank">#${idx + 1} ${item.instrumen}</span>
+                <span class="reco-pct">${item.cf_percent}% <small>(CF: ${item.cf_decimal})</small></span>
+              </div>
+              <div class="bar-track"><div class="bar-fill reco-fill" style="width:${item.cf_percent}%"></div></div>
+              <p class="reco-note">${item.note}</p>
+            </div>`;
+        });
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Analisis Profil & Rekomendasi";
+      }
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      runPrediction();
+    });
+  </script>
+</body>
+</html>
